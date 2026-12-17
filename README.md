@@ -1,9 +1,10 @@
-# Sky Viewer 
-Notion Link : https://app.notion.com/p/43123ed93d5a800c98befc98ff8d9848?v=43123ed93d5a80b0b9eb000c86471e73&source=copy_link
+# Sky Viewer
 
 A free-to-use, 360° desktop sky viewer that runs entirely in the browser. It has a minimal, mystical aesthetic and supports both real-time and time-traveled views. Pick a place on Earth and a moment in time, and look up.
 
 > Status: early development. The architecture below is the plan; checkboxes in the roadmap are ticked only once an outcome is verified.
+
+Notion Link: Notion Link : https://app.notion.com/p/43123ed93d5a800c98befc98ff8d9848?v=43123ed93d5a80b0b9eb000c86471e73&source=copy_link
 
 ## Goals
 
@@ -74,8 +75,6 @@ When the user changes the place or time, or the clock ticks:
 | Client storage | IndexedDB, Cache API |
 
 > Licensing note: verify the licence of the chosen catalog source before release. Some derived catalogs are CC BY-SA, and share-alike terms could affect white-label embeds.
-
-
 
 ## Folder structure
 
