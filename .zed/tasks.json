@@ -1,0 +1,10 @@
+// Run with Zed's "task: spawn" command
+[
+  { "label": "dev: web", "command": "npm run dev", "use_new_terminal": true },
+  { "label": "dev: server", "command": "npm run server:dev", "use_new_terminal": true },
+  { "label": "test", "command": "npm test" },
+  { "label": "test: watch", "command": "npm run test:watch", "use_new_terminal": true },
+  { "label": "check (types+lint+format+test)", "command": "npm run check" },
+  { "label": "db: seed", "command": "npm run db:seed" },
+  { "label": "catalog: build", "command": "npm run catalog:build" }
+]

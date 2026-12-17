@@ -1,0 +1,22 @@
+# deps / build
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+
+# env & secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# raw source catalogs downloaded by tools (large, licensed separately)
+tools/catalog-build/raw/
+tools/texture-build/raw/
+
+# blender temp
+*.blend1
+*.blend@
+
+# OS / logs
+.DS_Store
+*.log

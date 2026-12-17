@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "source": "HYG v4.1 (hyg.csv), CC BY-SA 4.0, astronexus",
+  "tiers": [
+    {
+      "maxMag": 6.5,
+      "file": "stars.m6.5.45a4074d14.bin",
+      "count": 8920,
+      "bytes": 214096
+    },
+    {
+      "maxMag": 7,
+      "file": "stars.m7.1237a1434c.bin",
+      "count": 15598,
+      "bytes": 374368
+    }
+  ]
+}

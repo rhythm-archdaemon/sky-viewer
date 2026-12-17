@@ -1,0 +1,10 @@
+{
+  "horizon": [
+    {
+      "id": "placeholder",
+      "file": "raw/placeholder-horizon.png",
+      "elevTopDeg": 35,
+      "elevBottomDeg": -10
+    }
+  ]
+}

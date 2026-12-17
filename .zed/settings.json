@@ -1,0 +1,33 @@
+// Project settings for Zed (https://zed.dev/docs/configuring-zed)
+{
+  "tab_size": 2,
+  "format_on_save": "on",
+  "remove_trailing_whitespace_on_save": true,
+  "ensure_final_newline_on_save": true,
+  "file_scan_exclusions": ["**/.git", "**/node_modules", "**/dist", "**/.DS_Store"],
+  "languages": {
+    "TypeScript": {
+      "language_servers": ["vtsls", "eslint", "!typescript-language-server", "..."],
+      "formatter": {
+        "external": {
+          "command": "./node_modules/.bin/prettier",
+          "arguments": ["--stdin-filepath", "{buffer_path}"]
+        }
+      },
+      "code_actions_on_format": { "source.fixAll.eslint": true }
+    },
+    "JavaScript": {
+      "formatter": {
+        "external": {
+          "command": "./node_modules/.bin/prettier",
+          "arguments": ["--stdin-filepath", "{buffer_path}"]
+        }
+      }
+    },
+    "JSON": { "formatter": "prettier" },
+    "Markdown": { "format_on_save": "off" }
+  },
+  "lsp": {
+    "vtsls": { "settings": { "typescript": { "tsdk": "node_modules/typescript/lib" } } }
+  }
+}

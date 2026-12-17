@@ -1,0 +1,22 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "tsBuildInfoFile": "./node_modules/.tmp/node.tsbuildinfo",
+    "lib": ["ES2022"],
+    "types": ["node"]
+  },
+  "include": [
+    "server",
+    "tools",
+    "tests",
+    "src/astro-math",
+    "src/time",
+    "src/catalog/format.ts",
+    "src/catalog/star-style.ts",
+    "src/state/cities.ts",
+    "src/state/observer.ts",
+    "vite.config.ts",
+    "eslint.config.js"
+  ]
+}

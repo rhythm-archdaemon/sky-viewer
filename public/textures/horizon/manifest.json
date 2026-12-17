@@ -1,0 +1,13 @@
+{
+  "default": "placeholder",
+  "horizons": [
+    {
+      "id": "placeholder",
+      "file": "placeholder.ce60e35243.webp",
+      "width": 4096,
+      "height": 512,
+      "elevTopDeg": 35,
+      "elevBottomDeg": -10
+    }
+  ]
+}
