@@ -13,4 +13,4 @@
 
 ## Git identity
 - The repo-local identity is now `niraulasaurav2 <niraulasaurav2@gmail.com>`.
-- The first pushed commit (`2b7f126`) carries the wrong author email. Correcting it needs an amend + force-push to `master`, which is awaiting the user's approval.
+- The first pushed commit (`2b7f126`) had the wrong author email. With the user's approval it was amended and force-pushed with lease; `master` is now `da7be82`, authored by niraulasaurav2.

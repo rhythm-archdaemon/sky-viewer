@@ -4,7 +4,7 @@
 
 | # | Item | Why it matters |
 |---|---|---|
-| 1 | Approve the force-push that fixes the author of commit `2b7f126` | Commit history shows the wrong email |
+| 1 | ~~Fix the author of commit `2b7f126`~~ ✅ done (`da7be82`) | — |
 | 2 | Rotate the ElevenLabs key and remove it from Notion; add the new key to `.env` | Exposed secret |
 | 3 | Provide the MongoDB **Atlas** URI (`.env`) and allow the dev IP | Server can't run without it |
 | 4 | Choose target hardware and browsers for the 60 FPS goal | Notion decision log, open |

@@ -11,4 +11,4 @@
 | 7 | Stars too faint | Initial size and alpha mapping too conservative | Larger minimum size, higher base alpha, core + glow falloff |
 | 8 | Credits showed a stale source string | Manifest built before the label change | Catalog rebuilt |
 | 9 | Catalog tiers overwrote one manifest | One output per run | Build writes all tiers into one manifest |
-| 10 | Commit authored with the wrong email | Identity question misread (the Claude account email was used, not the intended one) | Repo identity corrected to niraulasaurav2@gmail.com; **amend + force-push awaiting approval** |
+| 10 | Commit authored with the wrong email | Identity question misread (the Claude account email was used, not the intended one) | Repo identity corrected to niraulasaurav2@gmail.com; commit amended and force-pushed with lease (`2b7f126` → `da7be82`), approved by the user |

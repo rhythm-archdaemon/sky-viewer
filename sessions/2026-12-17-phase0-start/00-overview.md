@@ -1,7 +1,7 @@
 # Session 2026-12-17 · Phase 0 start
 
 **Goal:** initialize the Sky Viewer project from the README and the Notion workspace, then build the remaining Phase 1 (MVP) work.
-**Result:** project fully scaffolded and Phase 1 largely built. Pushed to `master` as commit *Initialization : Phase 0 ( start )*.
+**Result:** project fully scaffolded and Phase 1 largely built. Pushed to `master` as commit `da7be82` *Initialization : Phase 0 ( start )*.
 
 ## Steps (read in order)
 
@@ -26,7 +26,7 @@
 | Correctness | ★★★★★ | Star and Moon positions within 0.05° of an independent reference at 5 places across 1900–2100 |
 | Performance | ★★★★★ | 60 FPS (vsync cap) with 15,598 stars, Moon and horizon, p95 frame 17.7 ms on an Apple M5 |
 | Code quality | ★★★★☆ | Strict TypeScript, lint-enforced architecture boundary, 62 tests. No browser end-to-end tests yet |
-| Process | ★★★☆☆ | Notion access took three attempts (no link, then a private page, then the connector). The first push used the wrong git author email, and fixing it needs a force-push approval |
+| Process | ★★★☆☆ | Notion access took three attempts (no link, then a private page, then the connector). The first push used the wrong git author email (fixed by an approved force-push, now `da7be82`) |
 | Documentation | ★★★★☆ | README roadmap ticked only where verified; ADRs, phase status, benchmark and verification logs kept |
 
 ## Numbers
